@@ -79,7 +79,7 @@
     "karma-remap-istanbul": "^0.6.0",
     "karma-sourcemap-loader": "^0.3.7",
     "karma-webpack": "^2.0.9",
-    "lodash": "^4.17.4",
+    "lodash": "^4.17.21",
     "node-sass": "^4.7.2",
     "null-loader": "^0.1.1",
     "open-browser-webpack-plugin": "^0.0.5",
